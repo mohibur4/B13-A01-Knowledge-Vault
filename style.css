@@ -138,3 +138,67 @@ p{
  line-height: 20px;
 }
 
+.card-section {
+  text-align: center;
+  padding: 80px 20px;
+  color: white;
+}
+
+
+.card-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #001931;
+}
+
+
+.sub {
+  color: #627382;
+  margin-bottom: 50px;
+  font-size: 12px;
+}
+
+
+.box-container {
+  display: flex;         
+  gap: 25px;              
+  justify-content: center;
+}
+
+
+.box {
+  background:whitesmoke;
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 15px;   
+  box-shadow: 0px 0px px 0px; 
+  
+}
+
+
+.icon {
+  width: 60px;
+  height: 60px;
+  background: #F95555;
+  border-radius: 50%;
+  display: flex;         
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 24px;
+  color: white;
+}
+
+
+.box h3 {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #001931;
+  font-style: bold;
+}
+
+
+.box p {
+  color: #6b7c93;
+  font-size: 14px;
+}
