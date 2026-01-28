@@ -53,12 +53,10 @@ nav li:hover{
   background-size: cover;
   background-position: center;
   height: 100vh;
-
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-
   text-align: center;
   color: white;
   padding: 0 20px;
@@ -106,9 +104,11 @@ nav li:hover{
   padding: 14px 22px;
   font-size: 16px;
   gap: 16px;
-  
 }
 
+.btn-box1 img{
+  width:15.63px
+}
 
 .btn-box2{
   background: transparent;
@@ -201,4 +201,154 @@ p{
 .box p {
   color: #6b7c93;
   font-size: 14px;
+}
+
+.solution-section{
+  display: flex;
+  text-align: left;
+  gap: 60px;
+  max-width: 1360px;
+  margin-top: 40px;
+
+}
+.img-box{
+  margin-left: 120px;
+  
+}
+
+.img-box img{
+  max-width: 600px;
+  height: 600px;
+
+}
+
+.content-box{
+  max-width: 700px;
+}
+.section-tag{
+  color: #469165;
+  font-size: 16px;
+  margin-bottom: 16px;
+
+}
+
+.content-box h1{
+  font-size: 48px;
+  color: #001931;
+  margin-bottom: 16px;
+  
+}
+
+.description{
+  color: #627382;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+.list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+}
+
+.list li{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: #001931;
+}
+
+.list li img{
+  width: 20px;
+  height: 20px;
+}
+
+.banner{
+  margin: 120px;
+  text-align: center;
+  background-color: #F7F6F2;
+  max-width: 1360px;
+  padding: 120px;
+}
+
+#banner-text{
+  font-size: 30px;s
+  font-weight: bold;
+  margin-top:16px;
+  
+
+}
+
+#prg{
+  font-size:16px;
+  color: #627382;
+  margin-top: 16px;
+}
+.button{
+  color: #FFFFFF;
+  background-color: #469165;
+  padding: 12px 16px 12px 16px;
+  border-radius: 0px;
+  margin: 24px;
+  gap: 10px;
+  text-align: center;
+  /* color: white; */
+
+}
+
+.footer-box {
+  background-color: #001931;
+  padding: 60px 100px 30px;
+  color: white;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-img img {
+  width: 120px;
+}
+
+.social-section p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.icons {
+
+  display: flex;
+  gap: 16px;
+}
+
+.icons i{
+  width: 20px;
+  height: 20px;
+  background-color: #FFFFFF;
+  color: #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer; 
+}
+
+
+
+hr {
+  border: none;
+  border-top: 1px solid;
+  color: #E5E7EB;
+  margin: 40px 0 20px;
+}
+
+.copy {
+  text-align: center;
+  font-size: 16px;
+  
 }
